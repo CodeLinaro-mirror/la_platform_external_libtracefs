@@ -7,14 +7,14 @@ description: "libtracefs is a library that provides APIs to access to the Linux 
 third_party {
   license_type: RESTRICTED
   last_upgrade_date {
-    year: 2025
-    month: 1
-    day: 30
+    year: 2026
+    month: 7
+    day: 16
   }
   identifier {
     type: "Git"
     value: "https://git.kernel.org/pub/scm/libs/libtrace/libtracefs.git"
-    version: "417c2e3aa21af670cc5c13db633dd35292f2d0fa"
-    closest_version: "libtracefs-1.8.1"
+    version: "6fad6a14ba0d4c4b437d9e4eed7098d4bb07b4fc"
+    closest_version: "libtracefs-1.8.3"
   }
 }
